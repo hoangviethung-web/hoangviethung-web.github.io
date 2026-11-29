@@ -1,0 +1,40 @@
+---
+title: "Hoàng Việt Hùng"
+lang: vi
+description: "Trang cá nhân của Hoàng Việt Hùng, giảng viên và nhà nghiên cứu toán học."
+title-block-style: none
+---
+::: {.hero}
+[TOÁN HỌC · LÝ THUYẾT XÁC SUẤT]{.eyebrow}
+
+# Hoàng Việt Hùng
+
+[Viet Hung Hoang]{.subtitle}
+
+Giảng viên và nhà nghiên cứu toán học tại Trường Đại học Công nghiệp Thành phố Hồ Chí Minh.
+
+[English version](en/index.qmd) · [CV](cv/index.qmd)
+:::
+
+## Giới thiệu
+
+Tôi nghiên cứu lý thuyết xác suất, đặc biệt là bước đi ngẫu nhiên, chuyển động Brown và các hàm điều hòa. Tôi nhận bằng tiến sĩ Toán học năm 2023 từ Đại học Tours (Pháp) và Đại học Münster (Đức), dưới sự hướng dẫn của Kilian Raschel và Gerold Alsmeyer.
+
+Trang web này giới thiệu các hoạt động nghiên cứu và giảng dạy của tôi.
+
+::: {.section-grid}
+::: {.panel}
+## Research
+
+Công trình khoa học, hướng nghiên cứu và bài báo.
+
+[Xem hồ sơ nghiên cứu](research/index.qmd)
+:::
+::: {.panel}
+## Giảng dạy
+
+Tài liệu và các khóa học toán học trực tuyến bằng tiếng Việt. Nội dung đang được phát triển.
+
+[Xem phần giảng dạy](teaching/index.qmd)
+:::
+:::

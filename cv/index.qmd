@@ -1,0 +1,15 @@
+---
+title: "Curriculum Vitae"
+lang: en
+---
+## Current position
+
+Lecturer in Mathematics, Industrial University of Ho Chi Minh City, Vietnam.
+
+## Education
+
+- **2023 — PhD in Mathematics**, University of Tours and University of Münster. Supervisors: Kilian Raschel and Gerold Alsmeyer.
+- **2019 — Master's in Applied Mathematics**, Sorbonne Paris North University.
+- **2018 — Bachelor's in Mathematics Teacher Education**, Ho Chi Minh City University of Education.
+
+[Selected publications](../research/index.qmd)

@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "Hoàng Việt Hùng"
+  site-url: https://hoangviethung.com
+  navbar:
+    left:
+      - href: index.qmd
+        text: Trang chủ
+      - href: research/index.qmd
+        text: Research
+      - href: teaching/index.qmd
+        text: Giảng dạy
+      - href: cv/index.qmd
+        text: CV
+    right:
+      - href: en/index.qmd
+        text: English
+  page-footer:
+    left: "Hoàng Việt Hùng · Viet Hung Hoang"
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: false
+    lang: vi
