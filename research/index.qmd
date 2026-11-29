@@ -1,0 +1,26 @@
+---
+title: "Research"
+lang: en
+description: "Research interests and selected publications of Viet Hung Hoang."
+---
+## Research interests
+
+My research focuses on probability theory and its connections with analysis.
+
+- Random walks and Brownian motion in cones
+- Discrete and continuous harmonic functions
+- Reflected random walks and survival probabilities
+
+## Selected publications
+
+**Harmonic functions for singular quadrant walks**  
+With Kilian Raschel and Pierre Tarrago. *Indagationes Mathematicae*, 2023.  
+[arXiv:2208.00477](https://arxiv.org/abs/2208.00477)
+
+**Discrete harmonic functions for non-symmetric Laplace operators in the quarter plane**  
+*Markov Processes and Related Fields*, 2022.  
+[arXiv:2201.09985](https://arxiv.org/abs/2201.09985)
+
+**Constructing discrete harmonic functions in wedges**  
+With Kilian Raschel and Pierre Tarrago. *Transactions of the American Mathematical Society*, 2022.  
+[arXiv:2012.08947](https://arxiv.org/abs/2012.08947)

@@ -1,0 +1,13 @@
+---
+title: "Giảng dạy"
+lang: vi
+---
+Tôi đang chuẩn bị các khóa học toán học trực tuyến bằng tiếng Việt. Nội dung bài giảng sẽ được tổ chức theo chương và bài học, kết hợp video, ví dụ minh họa và bài tập.
+
+## Các khóa học dự kiến
+
+- Nhập môn Thống kê
+- Giải tích
+- Đại số tuyến tính
+
+Nền tảng học trực tuyến và quyền truy cập của học viên sẽ được triển khai trong giai đoạn tiếp theo.

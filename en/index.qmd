@@ -1,0 +1,40 @@
+---
+title: "Viet Hung Hoang"
+lang: en
+description: "Academic homepage of Viet Hung Hoang, mathematician and lecturer."
+title-block-style: none
+---
+::: {.hero}
+[MATHEMATICS · PROBABILITY THEORY]{.eyebrow}
+
+# Viet Hung Hoang
+
+[Hoàng Việt Hùng]{.subtitle}
+
+Lecturer and researcher in mathematics at the Industrial University of Ho Chi Minh City, Vietnam.
+
+[Tiếng Việt](../index.qmd) · [CV](../cv/index.qmd)
+:::
+
+## About
+
+I work in probability theory, with a particular interest in random walks, Brownian motion and harmonic functions. I received my PhD in mathematics in 2023 from the University of Tours and the University of Münster, under the supervision of Kilian Raschel and Gerold Alsmeyer.
+
+This website brings together my research and teaching activities.
+
+::: {.section-grid}
+::: {.panel}
+## Research
+
+Research interests and selected publications.
+
+[Explore research](../research/index.qmd)
+:::
+::: {.panel}
+## Teaching
+
+Mathematics courses and learning resources in Vietnamese, currently under development.
+
+[Teaching](../teaching/index.qmd)
+:::
+:::
